@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>音楽アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="header-title">気分や好みで選べる音楽アプリ</div>
+        <div class="header-controls">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="何を聴きたいですか？">
+            </div>
+            <button id="home-btn" class="icon-btn" title="ホーム">音楽</button>
+        </div>
+    </header>
+
+    <div class="player-card">
+        <div class="album-art">♫</div>
+        <div class="song-info">
+            <h2 id="song-title">曲のタイトル</h2>
+            <p id="song-artist">アーティスト名</p>
+        </div>
+
+        <div class="controls">
+            <label for="audio-file-input" class="file-label">+曲ファイルを追加</label>
+            <input type="file" id="audio-file-input" accept="audio/*"multiple hidden>
+            <button id="prev-btn" title="前の曲">⏮</button>
+            <button id="play-btn" title="再生 / 一時停止">▶</button>
+            <button id="next-btn" title="次の曲">⏭</button>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
