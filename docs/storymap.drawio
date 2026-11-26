@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="N1-GgV7r-7LoZth81Adp" name="ページ-1">
-        <mxGraphModel dx="911" dy="463" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1164" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -63,9 +63,6 @@
                 </mxCell>
                 <mxCell id="r-KvkqAw4cuos3Y-ra2r-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="フォルダでプレイリストを整理する" vertex="1">
                     <mxGeometry height="60" width="120" x="810" y="440" as="geometry"/>
-                </mxCell>
-                <mxCell id="r-KvkqAw4cuos3Y-ra2r-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="バックグラウンド再生ができる" vertex="1">
-                    <mxGeometry height="60" width="120" x="970" y="440" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-KvkqAw4cuos3Y-ra2r-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="プレイリストに追加する" vertex="1">
                     <mxGeometry height="60" width="120" x="810" y="340" as="geometry"/>
