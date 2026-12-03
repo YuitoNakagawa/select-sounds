@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="N1-GgV7r-7LoZth81Adp" name="ページ-1">
-        <mxGraphModel dx="1164" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="779" dy="735" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -27,9 +27,6 @@
                 </mxCell>
                 <mxCell id="r-KvkqAw4cuos3Y-ra2r-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="最近の検索を表示する" vertex="1">
                     <mxGeometry height="60" width="120" x="495" y="440" as="geometry"/>
-                </mxCell>
-                <mxCell id="r-KvkqAw4cuos3Y-ra2r-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="よく聞くアーティストなど関連性のある音楽を表示する" vertex="1">
-                    <mxGeometry height="60" width="120" x="495" y="540" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-KvkqAw4cuos3Y-ra2r-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="音声入力する" vertex="1">
                     <mxGeometry height="60" width="120" x="180" y="540" as="geometry"/>
@@ -108,6 +105,15 @@
                 </mxCell>
                 <mxCell id="r-KvkqAw4cuos3Y-ra2r-45" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="利便性拡張" vertex="1">
                     <mxGeometry height="80" width="120" x="30" y="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="M9_bxvY6U9ddnx3jtWf4-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="音楽を再生する" vertex="1">
+                    <mxGeometry height="60" width="120" x="1270" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="M9_bxvY6U9ddnx3jtWf4-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="再生バー追加" vertex="1">
+                    <mxGeometry height="60" width="120" x="1280" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="M9_bxvY6U9ddnx3jtWf4-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="音楽を再生する" vertex="1">
+                    <mxGeometry height="60" width="120" x="1280" y="540" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>

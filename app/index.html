@@ -1,58 +1,39 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>音楽アプリ</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Select Sounds</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header class="top-bar">
-        <div class="header-title">気分や好みで選べる音楽アプリ</div>
-        <div class="header-controls">
-            <div class="search-box">
-                <input type="text" id="search-input" placeholder="何を聴きたいですか？">
-            </div>
-            <button id="home-btn" class="icon-btn" title="ホーム">音楽</button>
-        </div>
-    </header>
+  <h1>Select Sounds</h1>
 
-    <main class="main-layout">
-        <section class="player-card">
-            <div class="album-art">♫</div>
-            <div class="song-info">
-                <h2 id="song-title">曲のタイトル</h2>
-                <p id="song-artist">アーティスト名</p>
-            </div>
+  <div class="toolbar">
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="曲名やアーティスト名で検索..." />
+      <button type="button" id="clear-search-btn" title="検索をクリア">×</button>
+    </div>
 
-            <div class="controls">
-                <label for="audio-file-input" class="file-label">+曲ファイルを追加</label>
-                <input type="file" id="audio-file-input" accept="audio/*" multiple hidden>
-                <button id="prev-btn" title="前の曲">⏮</button>
-                <button id="play-btn" title="再生 / 一時停止">▶</button>
-                <button id="next-btn" title="次の曲">⏭</button>
-            </div>
-            <div class="song-actions">
-                <button id="delete-btn" class="delete-btn" title="現在のリストから削除">削除</button>
-            </div>
-        </section>
+    <select id="playlist-select" title="プレイリスト選択"></select>
+    <button type="button" id="create-playlist-btn">+ プレイリスト</button>
 
-        <section class="playlist-panel">
-            <h2>プレイリスト</h2>
+    <label>
+      <button type="button" id="add-song-btn">+ 曲ファイルを追加</button>
+      <input type="file" id="file-input" accept="audio/*" multiple hidden />
+    </label>
+  </div>
 
-            <div class="playlist-create-form">
-                <input type="text" id="playlist-name-input" placeholder="新しいプレイリスト名（例: 作業用）">
-                <button id="create-playlist-btn" type="button">作成</button>
-            </div>
+  <p id="search-status"></p>
+  <ul id="song-list" class="song-list"></ul>
 
-            <div id="playlist-list" class="playlist-list"></div>
+  <div class="player-bar">
+    <button type="button" id="prev-btn" title="前の曲">⏮</button>
+    <button type="button" id="play-btn" title="再生 / 一時停止">▶</button>
+    <button type="button" id="next-btn" title="次の曲">⏭</button>
+    <span id="now-playing">再生中の曲はありません</span>
+  </div>
 
-            <h3 id="current-playlist-heading">すべての曲</h3>
-            <ul id="song-list" class="song-list"></ul>
-        </section>
-    </main>
-
-    <audio id="audio-player"></audio>
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
